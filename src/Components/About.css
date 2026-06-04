@@ -1,0 +1,11 @@
+.about{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 80vh;
+}
+.about h1{
+    text-align: justify;
+    text-size-adjust: 80px;
+}

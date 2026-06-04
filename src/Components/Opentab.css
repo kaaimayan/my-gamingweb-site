@@ -1,0 +1,10 @@
+.tabimg{
+    padding: 12,8;
+
+}
+.tabimg img{
+    height: 280px;
+    width: 80%;
+    display: list-item;
+    
+}

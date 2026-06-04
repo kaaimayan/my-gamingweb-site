@@ -1,0 +1,17 @@
+.Continer h1 {
+  color: fff;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+ font-weight: 500; 
+}
+.rainbow{
+    color: yellow;
+    font-weight: 800;
+    animation: rainbow 3s linear infinite;
+}
+
+@keyframes rainbow {
+    100%{
+        filter: hue-rotate(360deg);
+    }
+}
